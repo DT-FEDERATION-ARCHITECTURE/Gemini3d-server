@@ -26,7 +26,7 @@ import java.util.Map;
  * Multiple clients can watch the same session.
  */
 @Component
-public class InclusionWebSocketHandler extends TextWebSocketHandler {
+public class  InclusionWebSocketHandler extends TextWebSocketHandler {
 
     private static final Logger log = LoggerFactory.getLogger(InclusionWebSocketHandler.class);
     private final ObjectMapper objectMapper = new ObjectMapper();
